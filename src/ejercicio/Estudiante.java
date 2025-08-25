@@ -16,3 +16,4 @@ public class Estudiante extends Persona {
         System.out.println("Soy " + getNombre() + ", aprendiz de " + getPrograma() + ", y tengo " + getEdad() + " años");
     }
 }
+
