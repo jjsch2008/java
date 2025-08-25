@@ -43,7 +43,7 @@ public class Main {
         System.out.println("\n--- Prueba de esMayorDeEdad() ---");
         Persona persona4 = new Persona();
         persona4.setNombre("Pedro");
-        persona4.setEdad(17);
+        persona4.setEdad(18);
         persona4.presentarse();
         System.out.println(persona4.getNombre() + " es mayor de edad? " + persona4.esMayorDeEdad());
 
