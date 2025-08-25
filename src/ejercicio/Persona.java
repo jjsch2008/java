@@ -24,7 +24,11 @@ public class Persona {
         }
     }
 
-    public void saludar() {
+    public void presentarse() {
         System.out.println("Soy " + nombre + " y tengo " + edad + " años");
+    }
+
+    public boolean esMayorDeEdad() {
+        return edad >= 18;
     }
 }

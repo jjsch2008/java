@@ -11,7 +11,8 @@ public class Profesor extends Persona {
         this.especialidad = especialidad;
     }
 
+    @Override
     public void presentarse() {
-        System.out.println("Soy el profesor " + getNombre() + ", tengo " + getEdad() + " años y enseño " + especialidad + ".");
+        System.out.println("Soy el profesor " + getNombre() + ", tengo " + getEdad() + " años y enseño " + getEspecialidad() + ".");
     }
 }

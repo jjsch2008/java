@@ -9,19 +9,19 @@ public class Main {
         Persona persona1 = new Persona();
         persona1.setNombre("Juan");
         persona1.setEdad(25);
-        persona1.saludar();
+        persona1.presentarse();
 
         Persona persona2 = new Persona();
         persona2.setNombre("Maria");
         persona2.setEdad(30);
-        persona2.saludar();
+        persona2.presentarse();
 
         // Prueba de edad negativa
         System.out.println("\n--- Prueba de edad negativa ---");
         Persona persona3 = new Persona();
         persona3.setNombre("Carlos");
         persona3.setEdad(-5);
-        persona3.saludar(); // La edad no se establecerá y podría ser 0 o el valor por defecto.
+        persona3.presentarse(); // La edad no se establecerá y podría ser 0 o el valor por defecto.
 
         // Parte 3
         System.out.println("\n--- Parte 3 ---");
@@ -38,6 +38,20 @@ public class Main {
         profesor1.setEdad(40);
         profesor1.setEspecialidad("Programación");
         profesor1.presentarse();
+
+        // --- Prueba de esMayorDeEdad() ---
+        System.out.println("\n--- Prueba de esMayorDeEdad() ---");
+        Persona persona4 = new Persona();
+        persona4.setNombre("Pedro");
+        persona4.setEdad(17);
+        persona4.presentarse();
+        System.out.println(persona4.getNombre() + " es mayor de edad? " + persona4.esMayorDeEdad());
+
+        Persona persona5 = new Persona();
+        persona5.setNombre("Luisa");
+        persona5.setEdad(21);
+        persona5.presentarse();
+        System.out.println(persona5.getNombre() + " es mayor de edad? " + persona5.esMayorDeEdad());
 
         // --- Entrada de datos por Scanner ---
         System.out.println("\n--- Entrada de datos por Scanner ---");

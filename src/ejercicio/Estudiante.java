@@ -11,7 +11,8 @@ public class Estudiante extends Persona {
         this.programa = programa;
     }
 
+    @Override
     public void presentarse() {
-        System.out.println("Soy " + getNombre() + ", tengo " + getEdad() + " años y estudio " + programa + ".");
+        System.out.println("Soy " + getNombre() + ", aprendiz de " + getPrograma() + ", y tengo " + getEdad() + " años");
     }
 }
