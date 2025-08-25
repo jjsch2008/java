@@ -1,5 +1,7 @@
 package ejercicio;
 
+import java.util.Scanner;
+
 public class Main {
     public static void main(String[] args) {
         // Parte 1 (modificada para usar setters)
@@ -36,5 +38,35 @@ public class Main {
         profesor1.setEdad(40);
         profesor1.setEspecialidad("Programación");
         profesor1.presentarse();
+
+        // --- Entrada de datos por Scanner ---
+        System.out.println("\n--- Entrada de datos por Scanner ---");
+        Scanner scanner = new Scanner(System.in);
+
+        // Ingresar datos para un Estudiante
+        System.out.println("\n--- Ingresar datos para un Estudiante ---");
+        Estudiante estudianteScanner = new Estudiante();
+        System.out.print("Ingrese el nombre del estudiante: ");
+        estudianteScanner.setNombre(scanner.nextLine());
+        System.out.print("Ingrese la edad del estudiante: ");
+        estudianteScanner.setEdad(scanner.nextInt());
+        scanner.nextLine(); // Consumir el salto de línea
+        System.out.print("Ingrese el programa del estudiante: ");
+        estudianteScanner.setPrograma(scanner.nextLine());
+        estudianteScanner.presentarse();
+
+        // Ingresar datos para un Profesor
+        System.out.println("\n--- Ingresar datos para un Profesor ---");
+        Profesor profesorScanner = new Profesor();
+        System.out.print("Ingrese el nombre del profesor: ");
+        profesorScanner.setNombre(scanner.nextLine());
+        System.out.print("Ingrese la edad del profesor: ");
+        profesorScanner.setEdad(scanner.nextInt());
+        scanner.nextLine(); // Consumir el salto de línea
+        System.out.print("Ingrese la especialidad del profesor: ");
+        profesorScanner.setEspecialidad(scanner.nextLine());
+        profesorScanner.presentarse();
+
+        scanner.close();
     }
 }
